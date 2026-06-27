@@ -1,0 +1,28 @@
+.gradle/
+/build/
+/out/
+.gradle/
+
+# IntelliJ
+/.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java
+*.class
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+
+# Resources
+src/main/resources/**
